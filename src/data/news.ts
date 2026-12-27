@@ -32,7 +32,7 @@ export const news: NewsItem[] = [
   {
     slug: "homepage-launch",
     date: "2026년 6월 12일",
-    title: "EdgeBit 공식 홈페이지 오픈",
+    title: "EdgeBit 새 홈페이지 오픈",
     summary:
       "edgebit.co.kr 공식 홈페이지가 새롭게 오픈했습니다. 제품 정보와 최신 소식을 확인하세요.",
     content: `EdgeBit 공식 홈페이지가 오픈했습니다.

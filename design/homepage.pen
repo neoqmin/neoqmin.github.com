@@ -937,7 +937,7 @@
                       "id": "wG70T",
                       "name": "newsCard1Date",
                       "fill": "#666666",
-                      "content": "2025년 1월",
+                      "content": "2026년 8월 18일",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal"
@@ -949,7 +949,7 @@
                       "fill": "#1A1A1A",
                       "textGrowth": "fixed-width",
                       "width": "fill_container",
-                      "content": "PdfManager 2.0 출시",
+                      "content": "PyAutoFlow v1.0 출시",
                       "lineHeight": 1.4,
                       "fontFamily": "Inter",
                       "fontSize": 18,
@@ -962,66 +962,7 @@
                       "fill": "#666666",
                       "textGrowth": "fixed-width",
                       "width": "fill_container",
-                      "content": "다국어 지원 확대, 라이선스 시스템 개선, 프로세스 예외 관리 UI 개선이 포함된 주요 업데이트입니다.",
-                      "lineHeight": 1.6,
-                      "fontFamily": "Inter",
-                      "fontSize": 14,
-                      "fontWeight": "normal"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "cptEB",
-                  "name": "NewsCard2",
-                  "width": "fill_container",
-                  "fill": "#FFFFFF",
-                  "cornerRadius": 8,
-                  "effect": {
-                    "type": "shadow",
-                    "shadowType": "outer",
-                    "color": "#0000000a",
-                    "offset": {
-                      "x": 0,
-                      "y": 1
-                    },
-                    "blur": 2
-                  },
-                  "layout": "vertical",
-                  "gap": 16,
-                  "padding": 32,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "pM9QX",
-                      "name": "newsCard2Date",
-                      "fill": "#666666",
-                      "content": "2024년 11월",
-                      "fontFamily": "Inter",
-                      "fontSize": 12,
-                      "fontWeight": "normal"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Q9qiWD",
-                      "name": "newsCard2Title",
-                      "fill": "#1A1A1A",
-                      "textGrowth": "fixed-width",
-                      "width": "fill_container",
-                      "content": "PyAutoFlow Community 공개",
-                      "lineHeight": 1.4,
-                      "fontFamily": "Inter",
-                      "fontSize": 18,
-                      "fontWeight": "700"
-                    },
-                    {
-                      "type": "text",
-                      "id": "W4g6Z",
-                      "name": "newsCard2Desc",
-                      "fill": "#666666",
-                      "textGrowth": "fixed-width",
-                      "width": "fill_container",
-                      "content": "Python 스크립트 자동화 도구의 Community 버전이 무료로 공개되었습니다. 누구나 다운로드하여 사용할 수 있습니다.",
+                      "content": "Python 스크립트 편집·스케줄링·커뮤니티·학습 코스가 하나로 통합된 PyAutoFlow v1.0이 출시되었습니다.",
                       "lineHeight": 1.6,
                       "fontFamily": "Inter",
                       "fontSize": 14,
@@ -1055,7 +996,7 @@
                       "id": "RLQja",
                       "name": "newsCard3Date",
                       "fill": "#666666",
-                      "content": "2024년 9월",
+                      "content": "2026년 6월 12일",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal"
@@ -1306,7 +1247,7 @@
                   "name": "footerCopyright",
                   "opacity": 0.4,
                   "fill": "#FFFFFF",
-                  "content": "© 2025 EdgeBit. All rights reserved.",
+                  "content": "© 2026 EdgeBit. All rights reserved.",
                   "fontFamily": "Inter",
                   "fontSize": 13,
                   "fontWeight": "normal"

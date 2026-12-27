@@ -35,7 +35,7 @@ export const news: NewsItem[] = [
     title: "EdgeBit 새 홈페이지 오픈",
     summary:
       "edgebit.co.kr 공식 홈페이지가 새롭게 오픈했습니다. 제품 정보와 최신 소식을 확인하세요.",
-    content: `EdgeBit 공식 홈페이지가 오픈했습니다.
+    content: `EdgeBit 새 홈페이지가 오픈했습니다.
 
 edgebit.co.kr에서 제품 정보와 최신 소식을 확인하실 수 있습니다.
 

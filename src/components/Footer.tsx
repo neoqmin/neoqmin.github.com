@@ -47,7 +47,7 @@ export default function Footer() {
 
         <div className="h-px bg-white/[0.06]" />
 
-        <p className="text-sm text-white/40">© 2025 EdgeBit. All rights reserved.</p>
+        <p className="text-sm text-white/40">© 2026 EdgeBit. All rights reserved.</p>
       </div>
     </footer>
   );

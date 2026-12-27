@@ -1,5 +1,7 @@
 export interface NewsItem {
   slug: string;
+  // 실제로 공개한 날짜만 적는다. 제품 출시는 GitHub 릴리스의 공개일(published_at, UTC)이 기준이다.
+  // 확인: gh release view <태그> -R k-edgebit/PyAutoFlow-Release --json publishedAt
   date: string;
   title: string;
   summary: string;
@@ -9,7 +11,7 @@ export interface NewsItem {
 export const news: NewsItem[] = [
   {
     slug: "pyautoflow-v1-launch",
-    date: "2025년 6월",
+    date: "2026년 8월 18일",
     title: "PyAutoFlow v1.0 출시",
     summary:
       "Python 스크립트 편집·스케줄링·커뮤니티·학습 코스가 하나로 통합된 PyAutoFlow v1.0이 출시되었습니다.",
@@ -23,27 +25,13 @@ export const news: NewsItem[] = [
 - Python 단계별 학습 코스 제공
 - API 후킹 기반 안전 실행 환경
 
+공개 기록: https://github.com/k-edgebit/PyAutoFlow-Release/releases/tag/v1.0.0
+
 문의: help@edgebit.co.kr`,
   },
   {
-    slug: "pyautoflow-community-launch",
-    date: "2025년 3월",
-    title: "PyAutoFlow 커뮤니티 기능 오픈 베타",
-    summary:
-      "Python 스크립트를 공유하고 탐색할 수 있는 커뮤니티 기능이 오픈 베타로 공개되었습니다.",
-    content: `PyAutoFlow 커뮤니티 기능이 오픈 베타로 공개되었습니다.
-
-커뮤니티에서 다른 사용자가 공유한 스크립트를 탐색하고, 내 스크립트를 공유할 수 있습니다.
-
-- 스크립트 공개 공유 및 탐색
-- 좋아요·댓글 피드백
-- 스크립트 바로 실행 및 저장
-
-베타 기간 중 피드백은 help@edgebit.co.kr로 보내주세요.`,
-  },
-  {
     slug: "homepage-launch",
-    date: "2024년 9월",
+    date: "2026년 6월 12일",
     title: "EdgeBit 공식 홈페이지 오픈",
     summary:
       "edgebit.co.kr 공식 홈페이지가 새롭게 오픈했습니다. 제품 정보와 최신 소식을 확인하세요.",
